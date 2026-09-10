@@ -95,18 +95,15 @@ impersonate a nest, and a nest key cannot be used to act as a person.
 
 ## My part
 
-I worked on both sides of the platform — the SwarmHQ backend and the operator web
-application.
+I built the whole operator web application and almost all of the SwarmHQ backend,
+including authentication and the real-time data flow: the video path carrying the feed
+from the drone's onboard camera through to the backend and out to the operator watching
+live, and the controller path carrying input back the other way, from the browser down
+to the hardware.
 
-My main piece was the video path, end to end: carrying the feed from the drone's onboard
-camera all the way through to the application backend, and out to the operator watching
-it live. Alongside that: the API layer between the two codebases, the role-based routing
-and access boundaries, the supervisor and technician interfaces, and the path that
-carries controller input from the browser down to the embedded hardware on the drone
-controller.
-
-On this project the commits were made through Claude Code, so much of the history
-carries its name rather than mine.
+My teammates built the physical side — the mask hardware, its Raspberry Pi, and the AI
+running directly on that Pi, which scores how likely it is that what the drone is
+looking at is another drone.
 
 ## Media
 
